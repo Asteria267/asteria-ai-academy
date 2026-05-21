@@ -22,7 +22,7 @@ It combines:
 
 ## 🚀 Live Demo
 
-👉 https://YOUR-STREAMLIT-LINK.streamlit.app
+👉 https://asteria-ai-academy-kjecfgpe2tppyjctg3rdri.streamlit.app/
 
 ---
 
